@@ -1,0 +1,16 @@
+{
+  "name": "whatsapp-scheduled-bot",
+  "version": "1.0.0",
+  "description": "Bot de WhatsApp para mensajes programados con confirmacion",
+  "private": true,
+  "scripts": {
+    "start": "node src/index.js"
+  },
+  "dependencies": {
+    "better-sqlite3": "^11.0.0",
+    "dotenv": "^16.4.0",
+    "node-cron": "^3.0.3",
+    "qrcode-terminal": "^0.12.0",
+    "whatsapp-web.js": "github:pedroslopez/whatsapp-web.js"
+  }
+}
